@@ -1,0 +1,1 @@
+refactor: the codebase and I had a long talk at 3 a.m. — it agreed to be simpler, I agreed to stop asking it questions
